@@ -4,7 +4,7 @@ An interactive Sales Dashboard project designed to analyze and visualize busines
 
 ## 📷 Dashboard Preview
 
-![Sales Dashboard](screenshot.png)
+![Sales Dashboard](https://github.com/don310/Sales-Dashboard/blob/main/Screenshot.jpg)
 
 ## 🚀 Features
 
@@ -30,8 +30,8 @@ An interactive Sales Dashboard project designed to analyze and visualize busines
 
 Sales-Dashboard/
 │
-├── Screenshot.png
-├── Sales_Data.xlsx
+├── Screenshot.jpg
+├── Sales-data.xlsx
 └── README.md
 
 
