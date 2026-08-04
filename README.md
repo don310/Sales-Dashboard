@@ -22,7 +22,7 @@ An interactive Sales Dashboard project designed to analyze and visualize busines
 ## 🛠️ Tools & Technologies Used
 
 - Microsoft Excel
-- Power BI / Tableau
+- Tableau
 - Data Visualization
 - Sales Analytics
 
